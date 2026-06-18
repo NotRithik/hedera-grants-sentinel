@@ -1,0 +1,71 @@
+{
+  "programId": "hedera-ecosystem-grants-2026",
+  "programName": "Hedera Ecosystem Grants",
+  "status": "active",
+  "autoApproveUsd": 505,
+  "minApproveConfidence": 0.75,
+  "manualReviewOverCap": true,
+  "manualReviewDescription": "Grant Amount Policy blocked automatic payout because the approved amount exceeds the auto-pay cap. Admin approval is required to disburse.",
+  "allowedThemes": [
+    {
+      "id": "developer_tooling",
+      "label": "Developer Tooling",
+      "description": "SDK helpers, wallet utilities, CLI tools, and testnet developer workflows for Hedera builders.",
+      "keywords": [
+        "hedera developer tooling",
+        "wallet",
+        "account id",
+        "topic id",
+        "transaction memo",
+        "testnet",
+        "agent kit",
+        "cli",
+        "sdk"
+      ],
+      "repoSignals": [
+        "isHederaAccountId",
+        "isTopicId",
+        "buildGrantMemo",
+        "normalizeNetworkName",
+        "hedera-wallet-actions-kit",
+        "src/hedera/account.ts",
+        "src/hedera/topic.ts"
+      ],
+      "examples": [
+        "hedera-wallet-actions-kit"
+      ]
+    },
+    {
+      "id": "observability_analytics",
+      "label": "Observability / Analytics",
+      "description": "Hedera grant monitoring, HCS topic parsing, payout history, and treasury observability tooling.",
+      "keywords": [
+        "observability",
+        "hcs",
+        "audit topic",
+        "grant payout",
+        "topic message",
+        "grant activity",
+        "hedera grants",
+        "monitoring",
+        "payout history"
+      ],
+      "repoSignals": [
+        "parseTopicMessage",
+        "summarizeGrantActivity",
+        "GrantPayoutEvent",
+        "TopicMessageEnvelope",
+        "hedera-grants-observability-suite",
+        "src/hcs/parser.ts",
+        "src/grants/summary.ts"
+      ],
+      "examples": [
+        "hedera-grants-observability-suite"
+      ]
+    }
+  ],
+  "rejectIfNoThemeMatch": true,
+  "manualReviewThemes": [],
+  "updatedAt": "2026-06-13T16:03:41.613Z",
+  "updatedByLabel": "docker-seed"
+}

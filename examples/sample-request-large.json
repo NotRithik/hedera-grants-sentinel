@@ -1,0 +1,8 @@
+{
+  "applicantName": "Large Grant Applicant",
+  "recipientAccountId": "0.0.9224271",
+  "githubUrl": "https://github.com/hashgraph/hedera-agent-kit-js",
+  "requestedUsd": 1200,
+  "description": "Requesting a larger ecosystem grant for a multi-month Hedera tooling initiative that exceeds the auto-pay threshold and should be escalated to a human reviewer.",
+  "grantMemo": "Grant:Large Grant Applicant"
+}

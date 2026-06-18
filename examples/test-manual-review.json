@@ -1,0 +1,8 @@
+{
+  "applicantName": "Observability MVP Team",
+  "recipientAccountId": "0.0.9224271",
+  "githubUrl": "https://github.com/NotRithik/hedera-grants-observability-suite",
+  "requestedUsd": 1200,
+  "description": "Building an MVP observability suite for Hedera grant programs with HCS topic parsing, payout summaries, and a roadmap for mirror-node ingestion.",
+  "grantMemo": "Grant:Observability MVP Team"
+}

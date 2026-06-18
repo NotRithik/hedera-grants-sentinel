@@ -1,0 +1,10 @@
+{
+  "name": "generic-social-growth-bot",
+  "version": "0.1.0",
+  "description": "Schedule social posts and track engagement metrics for creator campaigns",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/index.ts"
+  },
+  "license": "MIT"
+}

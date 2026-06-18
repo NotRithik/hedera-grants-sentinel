@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${API_PORT:-3001}:3001"
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      PORT: "3001"
+      SERVE_WEB: "false"
+      DATA_DIR: /data
+      GRANT_LEDGER_PATH: /data/grant-submissions.json
+      THEME_POLICY_PATH: /data/theme-policy.json
+      THEME_POLICY_HISTORY_PATH: /data/theme-policy.history.jsonl
+      REVIEW_PACKETS_DIR: /data/review-packets
+    volumes:
+      - grants-data:/data
+    restart: unless-stopped
+
+volumes:
+  grants-data:
+    driver: local

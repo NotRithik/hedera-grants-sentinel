@@ -1,0 +1,46 @@
+{
+  "name": "grants-sentinel",
+  "version": "1.0.0",
+  "description": "Policy-governed Hedera grant treasury agent with GitHub review and HCS audit trail",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "review": "tsx src/index.ts",
+    "server": "tsx src/server.ts",
+    "dev": "concurrently -n server,web,admin -c cyan,magenta,yellow \"npm run server\" \"npm run dev:web\" \"npm run dev:admin\"",
+    "dev:web": "npm --prefix web run dev",
+    "dev:admin": "npm --prefix web-admin run dev",
+    "build": "tsc --noEmit",
+    "build:server": "tsc -p tsconfig.json",
+    "build:web": "npm --prefix web run build",
+    "build:admin": "npm --prefix web-admin run build",
+    "validate:themes": "tsx src/scripts/validate-theme-fixtures.ts",
+    "build:all": "npm run build && npm run build:web",
+    "start:prod": "node dist/server.js",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "setup:mock-usdc": "tsx src/scripts/setup-mock-usdc.ts",
+    "setup:audit-topic": "tsx src/scripts/setup-audit-topic.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.29",
+    "@hashgraph/hedera-agent-kit": "^4.0.0",
+    "@hashgraph/hedera-agent-kit-ai-sdk": "^1.0.0",
+    "@hiero-ledger/sdk": "^2.81.0",
+    "ai": "^6.0.86",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.7.2"
+  },
+  "license": "Apache-2.0"
+}

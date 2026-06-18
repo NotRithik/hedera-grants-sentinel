@@ -1,0 +1,12 @@
+{
+  "name": "hedera-wallet-actions-kit",
+  "version": "0.1.0",
+  "description": "Hedera developer tooling for wallet action validation and memo helpers",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "demo": "npx tsx examples/demo.ts"
+  },
+  "keywords": ["hedera", "hcs", "wallet", "testnet", "developer-tooling"],
+  "license": "Apache-2.0"
+}

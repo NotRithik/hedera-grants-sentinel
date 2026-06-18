@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+artifacts/
+data/
+.vercel/
+web/node_modules/
+web/dist/
+web/.vercel/
+web-admin/
+*.log
+.DS_Store
+.cursor/
+terminals/
+*.tsbuildinfo

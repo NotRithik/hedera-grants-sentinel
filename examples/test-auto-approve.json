@@ -1,0 +1,8 @@
+{
+  "applicantName": "Wallet Actions Builder",
+  "recipientAccountId": "0.0.9224271",
+  "githubUrl": "https://github.com/NotRithik/hedera-wallet-actions-kit",
+  "requestedUsd": 150,
+  "description": "Built Hedera developer tooling that validates account IDs, topic IDs, and transaction memos for wallet action automation on Testnet.",
+  "grantMemo": "Grant:Wallet Actions Builder"
+}

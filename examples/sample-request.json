@@ -1,0 +1,8 @@
+{
+  "applicantName": "Demo Builder",
+  "recipientAccountId": "0.0.9224271",
+  "githubUrl": "https://github.com/hashgraph/hedera-agent-kit-js",
+  "requestedUsd": 150,
+  "description": "Built a Hedera Agent Kit integration that demonstrates policy-governed treasury payouts with HCS audit logging for ecosystem grant submissions.",
+  "grantMemo": "Grant:Demo Builder"
+}
